@@ -123,9 +123,3 @@ Your images are probably too large. Resize them (see Photos above).
 Copy the exact error message or take a screenshot before asking for help. It makes problems much faster to solve.
 
 ---
-
-## For chapter leads: publishing this template
-
-To let members click **Use this template**: put these files in a new public repo (for example `portfolio-template`), then go to **Settings** and check **Template repository**. Members will see the green **Use this template** button.
-
-You can delete this section from your members' copies, or replace this README with a short one about your own site.
